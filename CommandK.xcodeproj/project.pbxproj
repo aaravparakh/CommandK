@@ -1,0 +1,423 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000000000000000000001 /* CommandKApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000001 /* CommandKApp.swift */; };
+		A10000000000000000000003 /* HotKeyManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000003 /* HotKeyManager.swift */; };
+		A10000000000000000000004 /* CommandPalettePanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000004 /* CommandPalettePanel.swift */; };
+		A10000000000000000000005 /* CommandPaletteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000005 /* CommandPaletteView.swift */; };
+		DE5447BE3010894400A67858 /* ContextCapture.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE5447BD3010894400A67858 /* ContextCapture.swift */; };
+		DE5447C23010898E00A67858 /* AccessibilityPermission.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE5447BF3010898E00A67858 /* AccessibilityPermission.swift */; };
+		DE5447C33010898E00A67858 /* PermissionsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE5447C03010898E00A67858 /* PermissionsView.swift */; };
+		DE5447C43010898E00A67858 /* PermissionsWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE5447C13010898E00A67858 /* PermissionsWindowController.swift */; };
+		DE5447C830108A3800A67858 /* CommandPaletteController.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE5447C730108A3800A67858 /* CommandPaletteController.swift */; };
+		DE5447CC30108A9100A67858 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE5447CB30108A9100A67858 /* AppDelegate.swift */; };
+		DE5447D23011474600A67858 /* GeminiAPIKeyStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE5447D03011474600A67858 /* GeminiAPIKeyStore.swift */; };
+		DE5447D33011474600A67858 /* KeychainStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE5447D13011474600A67858 /* KeychainStore.swift */; };
+		DE5447D63011476F00A67858 /* APIKeySettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE5447D43011476F00A67858 /* APIKeySettingsView.swift */; };
+		DE5447D73011476F00A67858 /* SettingsWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE5447D53011476F00A67858 /* SettingsWindowController.swift */; };
+		DE5447D93011478400A67858 /* GeminiClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE5447D83011478400A67858 /* GeminiClient.swift */; };
+		DE5447DD3011969F00A67858 /* ActionLogger.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE5447DB3011969F00A67858 /* ActionLogger.swift */; };
+		DE5447DE3011969F00A67858 /* CalendarManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE5447DC3011969F00A67858 /* CalendarManager.swift */; };
+		DE5447E43011985100A67858 /* Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = DE5447E33011985100A67858 /* Info.plist */; };
+		DE5447E63011B63F00A67858 /* ReminderManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE5447E53011B63F00A67858 /* ReminderManager.swift */; };
+		DE5447EA3011BC5F00A67858 /* NotesManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE5447E93011BC5F00A67858 /* NotesManager.swift */; };
+		DE5447EB3011BC5F00A67858 /* AppleScriptRunner.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE5447E73011BC5F00A67858 /* AppleScriptRunner.swift */; };
+		DE5447EC3011BC5F00A67858 /* MessagesManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE5447E83011BC5F00A67858 /* MessagesManager.swift */; };
+		DE5447F23012F3E700A67858 /* FinderRevealer.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE5447F03012F3E700A67858 /* FinderRevealer.swift */; };
+		DE5447F33012F3E700A67858 /* ContactsManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE5447EF3012F3E700A67858 /* ContactsManager.swift */; };
+		DE5447F43012F3E700A67858 /* OpenURLManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE5447F13012F3E700A67858 /* OpenURLManager.swift */; };
+		DE5447F630144D6300A67858 /* SessionActionHistory.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE5447F530144D6300A67858 /* SessionActionHistory.swift */; };
+		DE5447F930144D8000A67858 /* RecentActionsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE5447F730144D8000A67858 /* RecentActionsView.swift */; };
+		DE5447FA30144D8000A67858 /* RecentActionsWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE5447F830144D8000A67858 /* RecentActionsWindowController.swift */; };
+		DE5447FC30169B9400A67858 /* HotKeyPreference.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE5447FB30169B9400A67858 /* HotKeyPreference.swift */; };
+		DE5447FE30169BC700A67858 /* ShortcutRecorderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE5447FD30169BC700A67858 /* ShortcutRecorderView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A20000000000000000000001 /* CommandKApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommandKApp.swift; sourceTree = "<group>"; };
+		A20000000000000000000003 /* HotKeyManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotKeyManager.swift; sourceTree = "<group>"; };
+		A20000000000000000000004 /* CommandPalettePanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommandPalettePanel.swift; sourceTree = "<group>"; };
+		A20000000000000000000005 /* CommandPaletteView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommandPaletteView.swift; sourceTree = "<group>"; };
+		A30000000000000000000001 /* CommandK.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CommandK.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DE5447BD3010894400A67858 /* ContextCapture.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContextCapture.swift; sourceTree = "<group>"; };
+		DE5447BF3010898E00A67858 /* AccessibilityPermission.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccessibilityPermission.swift; sourceTree = "<group>"; };
+		DE5447C03010898E00A67858 /* PermissionsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PermissionsView.swift; sourceTree = "<group>"; };
+		DE5447C13010898E00A67858 /* PermissionsWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PermissionsWindowController.swift; sourceTree = "<group>"; };
+		DE5447C730108A3800A67858 /* CommandPaletteController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommandPaletteController.swift; sourceTree = "<group>"; };
+		DE5447CB30108A9100A67858 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		DE5447D03011474600A67858 /* GeminiAPIKeyStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeminiAPIKeyStore.swift; sourceTree = "<group>"; };
+		DE5447D13011474600A67858 /* KeychainStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainStore.swift; sourceTree = "<group>"; };
+		DE5447D43011476F00A67858 /* APIKeySettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIKeySettingsView.swift; sourceTree = "<group>"; };
+		DE5447D53011476F00A67858 /* SettingsWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsWindowController.swift; sourceTree = "<group>"; };
+		DE5447D83011478400A67858 /* GeminiClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeminiClient.swift; sourceTree = "<group>"; };
+		DE5447DB3011969F00A67858 /* ActionLogger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActionLogger.swift; sourceTree = "<group>"; };
+		DE5447DC3011969F00A67858 /* CalendarManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarManager.swift; sourceTree = "<group>"; };
+		DE5447E33011985100A67858 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		DE5447E53011B63F00A67858 /* ReminderManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderManager.swift; sourceTree = "<group>"; };
+		DE5447E73011BC5F00A67858 /* AppleScriptRunner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppleScriptRunner.swift; sourceTree = "<group>"; };
+		DE5447E83011BC5F00A67858 /* MessagesManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessagesManager.swift; sourceTree = "<group>"; };
+		DE5447E93011BC5F00A67858 /* NotesManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotesManager.swift; sourceTree = "<group>"; };
+		DE5447EF3012F3E700A67858 /* ContactsManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContactsManager.swift; sourceTree = "<group>"; };
+		DE5447F03012F3E700A67858 /* FinderRevealer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FinderRevealer.swift; sourceTree = "<group>"; };
+		DE5447F13012F3E700A67858 /* OpenURLManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenURLManager.swift; sourceTree = "<group>"; };
+		DE5447F530144D6300A67858 /* SessionActionHistory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionActionHistory.swift; sourceTree = "<group>"; };
+		DE5447F730144D8000A67858 /* RecentActionsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecentActionsView.swift; sourceTree = "<group>"; };
+		DE5447F830144D8000A67858 /* RecentActionsWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecentActionsWindowController.swift; sourceTree = "<group>"; };
+		DE5447FB30169B9400A67858 /* HotKeyPreference.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotKeyPreference.swift; sourceTree = "<group>"; };
+		DE5447FD30169BC700A67858 /* ShortcutRecorderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShortcutRecorderView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A40000000000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A50000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				A50000000000000000000002 /* CommandK */,
+				A50000000000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A50000000000000000000002 /* CommandK */ = {
+			isa = PBXGroup;
+			children = (
+				DE5447E33011985100A67858 /* Info.plist */,
+				DE5447DA3011965800A67858 /* Actions */,
+				DE5447CF301143C500A67858 /* Settings */,
+				DE5447CE301143BB00A67858 /* LLM */,
+				DE5447CD301143AA00A67858 /* Security */,
+				DE5447BC3010891800A67858 /* Context */,
+				DE5447BB3010891000A67858 /* Permissions */,
+				A20000000000000000000001 /* CommandKApp.swift */,
+				DE5447CB30108A9100A67858 /* AppDelegate.swift */,
+				A50000000000000000000004 /* HotKey */,
+				A50000000000000000000005 /* UI */,
+			);
+			path = CommandK;
+			sourceTree = "<group>";
+		};
+		A50000000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A30000000000000000000001 /* CommandK.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A50000000000000000000004 /* HotKey */ = {
+			isa = PBXGroup;
+			children = (
+				DE5447FB30169B9400A67858 /* HotKeyPreference.swift */,
+				A20000000000000000000003 /* HotKeyManager.swift */,
+			);
+			path = HotKey;
+			sourceTree = "<group>";
+		};
+		A50000000000000000000005 /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				DE5447F730144D8000A67858 /* RecentActionsView.swift */,
+				DE5447F830144D8000A67858 /* RecentActionsWindowController.swift */,
+				DE5447C730108A3800A67858 /* CommandPaletteController.swift */,
+				A20000000000000000000004 /* CommandPalettePanel.swift */,
+				A20000000000000000000005 /* CommandPaletteView.swift */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		DE5447BB3010891000A67858 /* Permissions */ = {
+			isa = PBXGroup;
+			children = (
+				DE5447BF3010898E00A67858 /* AccessibilityPermission.swift */,
+				DE5447C03010898E00A67858 /* PermissionsView.swift */,
+				DE5447C13010898E00A67858 /* PermissionsWindowController.swift */,
+			);
+			path = Permissions;
+			sourceTree = "<group>";
+		};
+		DE5447BC3010891800A67858 /* Context */ = {
+			isa = PBXGroup;
+			children = (
+				DE5447BD3010894400A67858 /* ContextCapture.swift */,
+			);
+			path = Context;
+			sourceTree = "<group>";
+		};
+		DE5447CD301143AA00A67858 /* Security */ = {
+			isa = PBXGroup;
+			children = (
+				DE5447D03011474600A67858 /* GeminiAPIKeyStore.swift */,
+				DE5447D13011474600A67858 /* KeychainStore.swift */,
+			);
+			path = Security;
+			sourceTree = "<group>";
+		};
+		DE5447CE301143BB00A67858 /* LLM */ = {
+			isa = PBXGroup;
+			children = (
+				DE5447D83011478400A67858 /* GeminiClient.swift */,
+			);
+			path = LLM;
+			sourceTree = "<group>";
+		};
+		DE5447CF301143C500A67858 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				DE5447FD30169BC700A67858 /* ShortcutRecorderView.swift */,
+				DE5447D43011476F00A67858 /* APIKeySettingsView.swift */,
+				DE5447D53011476F00A67858 /* SettingsWindowController.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		DE5447DA3011965800A67858 /* Actions */ = {
+			isa = PBXGroup;
+			children = (
+				DE5447F530144D6300A67858 /* SessionActionHistory.swift */,
+				DE5447EF3012F3E700A67858 /* ContactsManager.swift */,
+				DE5447F03012F3E700A67858 /* FinderRevealer.swift */,
+				DE5447F13012F3E700A67858 /* OpenURLManager.swift */,
+				DE5447E73011BC5F00A67858 /* AppleScriptRunner.swift */,
+				DE5447E83011BC5F00A67858 /* MessagesManager.swift */,
+				DE5447E93011BC5F00A67858 /* NotesManager.swift */,
+				DE5447E53011B63F00A67858 /* ReminderManager.swift */,
+				DE5447DB3011969F00A67858 /* ActionLogger.swift */,
+				DE5447DC3011969F00A67858 /* CalendarManager.swift */,
+			);
+			path = Actions;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A60000000000000000000001 /* CommandK */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A80000000000000000000003 /* Build configuration list for PBXNativeTarget "CommandK" */;
+			buildPhases = (
+				A70000000000000000000001 /* Sources */,
+				A40000000000000000000001 /* Frameworks */,
+				A70000000000000000000002 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CommandK;
+			productName = CommandK;
+			productReference = A30000000000000000000001 /* CommandK.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A90000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					A60000000000000000000001 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = A80000000000000000000001 /* Build configuration list for PBXProject "CommandK" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A50000000000000000000001;
+			productRefGroup = A50000000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A60000000000000000000001 /* CommandK */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A70000000000000000000002 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DE5447E43011985100A67858 /* Info.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A70000000000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DE5447DD3011969F00A67858 /* ActionLogger.swift in Sources */,
+				DE5447DE3011969F00A67858 /* CalendarManager.swift in Sources */,
+				A10000000000000000000001 /* CommandKApp.swift in Sources */,
+				A10000000000000000000003 /* HotKeyManager.swift in Sources */,
+				DE5447C830108A3800A67858 /* CommandPaletteController.swift in Sources */,
+				DE5447F930144D8000A67858 /* RecentActionsView.swift in Sources */,
+				DE5447FA30144D8000A67858 /* RecentActionsWindowController.swift in Sources */,
+				DE5447D63011476F00A67858 /* APIKeySettingsView.swift in Sources */,
+				DE5447D73011476F00A67858 /* SettingsWindowController.swift in Sources */,
+				A10000000000000000000004 /* CommandPalettePanel.swift in Sources */,
+				DE5447C23010898E00A67858 /* AccessibilityPermission.swift in Sources */,
+				DE5447E63011B63F00A67858 /* ReminderManager.swift in Sources */,
+				DE5447FC30169B9400A67858 /* HotKeyPreference.swift in Sources */,
+				DE5447D93011478400A67858 /* GeminiClient.swift in Sources */,
+				DE5447F630144D6300A67858 /* SessionActionHistory.swift in Sources */,
+				DE5447FE30169BC700A67858 /* ShortcutRecorderView.swift in Sources */,
+				DE5447C33010898E00A67858 /* PermissionsView.swift in Sources */,
+				DE5447C43010898E00A67858 /* PermissionsWindowController.swift in Sources */,
+				DE5447EA3011BC5F00A67858 /* NotesManager.swift in Sources */,
+				DE5447EB3011BC5F00A67858 /* AppleScriptRunner.swift in Sources */,
+				DE5447EC3011BC5F00A67858 /* MessagesManager.swift in Sources */,
+				DE5447BE3010894400A67858 /* ContextCapture.swift in Sources */,
+				DE5447CC30108A9100A67858 /* AppDelegate.swift in Sources */,
+				DE5447F23012F3E700A67858 /* FinderRevealer.swift in Sources */,
+				DE5447F33012F3E700A67858 /* ContactsManager.swift in Sources */,
+				DE5447F43012F3E700A67858 /* OpenURLManager.swift in Sources */,
+				A10000000000000000000005 /* CommandPaletteView.swift in Sources */,
+				DE5447D23011474600A67858 /* GeminiAPIKeyStore.swift in Sources */,
+				DE5447D33011474600A67858 /* KeychainStore.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		AA0000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		AA0000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_OPTIMIZATION_LEVEL = s;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		AA0000000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_APP_SANDBOX = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = CommandK/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.commandk.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		AA0000000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_APP_SANDBOX = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = CommandK/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.commandk.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A80000000000000000000001 /* Build configuration list for PBXProject "CommandK" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA0000000000000000000001 /* Debug */,
+				AA0000000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A80000000000000000000003 /* Build configuration list for PBXNativeTarget "CommandK" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA0000000000000000000003 /* Debug */,
+				AA0000000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A90000000000000000000001 /* Project object */;
+}

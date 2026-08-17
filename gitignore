@@ -1,0 +1,27 @@
+# Xcode
+.DS_Store
+*.xcuserstate
+*.xcscmblueprint
+xcuserdata/
+DerivedData/
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Build products
+build/
+Build/
+
+# Swift Package Manager
+.swiftpm/
+.build/
+
+# CocoaPods (not currently used, but harmless to ignore)
+Pods/
+
+# Never commit secrets — Command-K stores the Gemini API key in Keychain
+# at runtime, never in a file, but this is a safety net regardless.
+*.env
+Secrets.swift
